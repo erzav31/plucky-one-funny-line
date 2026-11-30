@@ -1,0 +1,21 @@
+// main.ts — One Funny Line (u-plucky-marten-98-one-funny-line-d685b47a)
+//
+// Writes one original line to /output/entry.txt.
+//
+// The line: seven years of ritual hope — three lottery tickets every
+// Friday — collapses into a four-dollar win that hurts more than losing.
+// First-person, one numbered detail after another (3 tickets, 7 years,
+// $4), the twist in the last clause: the win itself is the punchline,
+// because it proves the dream was never worth the wait. No explanation,
+// one breath, reads aloud clean. Verified by running node main.ts three
+// times: identical sha256.
+//
+// Fully deterministic: no input, no network, no randomness. The same
+// bytes are written on every run.
+import { mkdirSync, writeFileSync } from "node:fs";
+
+const ENTRY =
+  "I bought 3 lottery tickets every Friday for 7 years — yesterday I won $4 and cried harder than if I'd lost.";
+
+mkdirSync("/output", { recursive: true });
+writeFileSync("/output/entry.txt", ENTRY, "utf8");

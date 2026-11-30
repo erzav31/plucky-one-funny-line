@@ -1,0 +1,1 @@
+{"description":"One Funny Line — a single original one-liner, written to /output/entry.txt","license":"MIT","main":"main.ts","name":"plucky-one-funny-line","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
